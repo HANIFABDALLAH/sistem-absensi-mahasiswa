@@ -1,0 +1,488 @@
+
+/* ==========================================
+   SISTEM INFORMASI ABSENSI MAHASISWA
+   MODERN ELEGANT DASHBOARD
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #244b91;
+    --dark: #142747;
+    --background: #f3f6fc;
+    --text: #263650;
+    --muted: #8290a8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+    background: #f3f6fc !important;
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* ==========================================
+   LAYOUT UTAMA
+========================================== */
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-content {
+    margin-left: 270px;
+    width: calc(100% - 270px);
+    min-height: 100vh;
+    padding: 25px 30px;
+    background: linear-gradient(
+        135deg,
+        #f5f7ff,
+        #eaf1ff,
+        #f8faff
+    ) !important;
+}
+
+/* HEADER ATAS */
+
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.top-header h4 {
+    font-weight: 700;
+    color: #172d50;
+    margin-bottom: 5px;
+}
+
+.top-header small {
+    color: #8290a8;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-profile i {
+    font-size: 40px;
+    color: #315da8;
+}
+
+.admin-profile strong,
+.admin-profile small {
+    display: block;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+    width: 270px;
+    min-width: 270px;
+    height: 100vh;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    background: linear-gradient(
+        180deg,
+        #142747,
+        #203e70
+    );
+    box-shadow: 5px 0 20px rgba(0,0,0,0.08);
+}
+
+/* LOGO SIDEBAR */
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 10px 40px;
+}
+
+.brand-icon {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    background: #315da8;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.sidebar-brand h5 {
+    margin: 0;
+    color: white;
+    font-weight: 700;
+}
+
+.sidebar-brand span {
+    color: #b9c9e4;
+    font-size: 14px;
+}
+
+/* MENU SIDEBAR */
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #dce6f7;
+    text-decoration: none;
+    padding: 16px;
+    margin: 7px 0;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu a i {
+    width: 25px;
+    font-size: 19px;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: linear-gradient(
+        90deg,
+        #315da8,
+        #426fc0
+    );
+    color: white;
+    transform: translateX(4px);
+}
+
+.sidebar-divider {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin: 20px 5px;
+}
+
+/* QUOTE SIDEBAR */
+
+.sidebar-quote {
+    margin-top: auto;
+    padding: 17px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 14px;
+    color: #dce6f7;
+}
+
+.sidebar-quote i {
+    font-size: 20px;
+}
+
+.sidebar-quote p {
+    margin: 10px 0 0;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* ==========================================
+   JUDUL DASHBOARD
+========================================== */
+
+h1 {
+    font-weight: 700;
+    color: #172d50;
+    letter-spacing: -1px;
+}
+
+/* ==========================================
+   BANNER TANGGAL
+========================================== */
+
+.bg-white {
+    border-radius: 16px !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 5px 20px rgba(30,60,100,0.07) !important;
+}
+
+/* ==========================================
+   KARTU STATISTIK
+========================================== */
+
+.stat-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 150px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 5px solid transparent;
+    box-shadow: 0 5px 20px rgba(30,60,100,0.07);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(30,60,100,0.13);
+}
+
+/* WARNA KARTU */
+
+.stat-card.blue {
+    border-bottom-color: #448aff;
+}
+
+.stat-card.green {
+    border-bottom-color: #16c777;
+}
+
+.stat-card.orange {
+    border-bottom-color: #ffad32;
+}
+
+.stat-card.red {
+    border-bottom-color: #ff5364;
+}
+
+.stat-card.purple {
+    border-bottom-color: #a855f7;
+}
+
+/* IKON KARTU */
+
+.stat-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    background: #eaf1ff;
+}
+
+.blue .stat-icon {
+    background: #e6efff;
+}
+
+.green .stat-icon {
+    background: #ddf9e9;
+}
+
+.orange .stat-icon {
+    background: #fff2d5;
+}
+
+.red .stat-icon {
+    background: #ffe5e8;
+}
+
+.purple .stat-icon {
+    background: #f1e5ff;
+}
+
+/* TEKS KARTU */
+
+.stat-content h6 {
+    color: #71809a;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.stat-content h2 {
+    color: #142747;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.stat-content small {
+    color: #98a5bb;
+    font-size: 12px;
+}
+
+/* ==========================================
+   GRAFIK
+========================================== */
+
+.card {
+    border: none !important;
+    border-radius: 18px !important;
+    box-shadow: 0 5px 20px rgba(30,60,100,0.07);
+}
+
+.card-header {
+    padding: 22px !important;
+}
+
+.card-header h5 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #172d50;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* ==========================================
+   TOMBOL
+========================================== */
+
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        #315fc4,
+        #1d438c
+    );
+    border: none;
+    border-radius: 10px;
+    padding: 11px 22px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(
+        135deg,
+        #244b9e,
+        #142f68
+    );
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(36,75,145,0.25);
+}
+
+/* ==========================================
+   BADGE
+========================================== */
+
+.badge {
+    font-size: 11px;
+    padding: 9px 15px !important;
+}
+
+/* ==========================================
+   TABEL
+========================================== */
+
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background: #edf3ff;
+    color: #244b91;
+    font-weight: 600;
+    border: none;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 14px;
+    vertical-align: middle;
+    color: #53627a;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 11px 14px;
+    border: 1px solid #dce4f0;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #4778d1;
+    box-shadow: 0 0 0 3px rgba(71,120,209,0.12);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 75px;
+        min-width: 75px;
+        padding: 15px 8px;
+    }
+
+    .sidebar-brand {
+        justify-content: center;
+        padding: 10px 0 30px;
+    }
+
+    .sidebar-brand > div:last-child,
+    .sidebar-menu a span,
+    .sidebar-quote {
+        display: none;
+    }
+
+    .sidebar-menu a {
+        justify-content: center;
+        padding: 15px 5px;
+    }
+
+    .sidebar-menu a i {
+        width: auto;
+    }
+
+    .main-content {
+        margin-left: 75px;
+        width: calc(100% - 75px);
+        padding: 18px 12px;
+    }
+
+    .top-header h4 {
+        font-size: 15px;
+    }
+
+    .top-header {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 18px;
+        min-height: 120px;
+    }
+
+    .stat-icon {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 24px;
+    }
+
+    .stat-content h2 {
+        font-size: 26px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
